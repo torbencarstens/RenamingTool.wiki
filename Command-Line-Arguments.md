@@ -2,7 +2,7 @@ You can use following command line arguments:
 
 ***
 
-**-d : Directory**
+**-d, -directory : Directory**
 
 _Default:_ .
 
@@ -17,7 +17,7 @@ RenamingTool.exe -d .
 
 ***
 
-**-o : Output**
+**-o, -output: Output**
 
 _Default:_ false
 
@@ -32,7 +32,7 @@ RenamingTool.exe -o false
 
 ***
 
-**-def : Default filename**
+**-def, -default : Default filename**
 
 _Default:_ RenamedByRenamingTool
 
@@ -43,7 +43,7 @@ RenamingTool.exe -def TODO_RENAME
 
 ***
 
-**-p : Prefix**
+**-p, -prefix : Prefix**
 
 _Default:_ There is no default value
 
@@ -57,7 +57,7 @@ RenamingTool.exe -delim , -p SV_,SD_,SA_
 
 ***
 
-**-s : Suffix**
+**-s, -suffix : Suffix**
 
 _Default:_ any
 
@@ -72,7 +72,7 @@ RenamingTool.exe -delim , -s mp3,jpg
 
 ***
 
-**-delim : Delimiter**
+**-delim, -delimiter : Delimiter**
 
 _Default:_ ;
 
