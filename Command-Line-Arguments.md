@@ -41,6 +41,8 @@ This will set a default filename in case the prefix is the name of a file(e.g. P
 _Example:_
 RenamingTool.exe -def TODO_RENAME
 
+***
+
 **-p : Prefix**
 
 _Default:_ There is no default value
@@ -52,6 +54,8 @@ You can enter multiple prefixes with a delimiter between them.
 _Example:_
 RenamingTool.exe -p SV_;SD_;SA_
 RenamingTool.exe -delim , -p SV_,SD_,SA_
+
+***
 
 **-s : Suffix**
 
@@ -65,6 +69,8 @@ _Example:_
 RenamingTool.exe -s mp3;jpg
 RenamingTool.exe -s .mp3;.jpg
 RenamingTool.exe -delim , -s mp3,jpg
+
+***
 
 **-delim : Delimiter**
 
