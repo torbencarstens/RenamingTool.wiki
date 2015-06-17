@@ -17,6 +17,37 @@ RenamingTool.exe -d .
 
 ***
 
+**-def, -default : Default filename**
+
+_Default:_ RenamedByRenamingTool
+
+This will set a default filename in case the prefix is the name of a file(e.g. Prefix: SV_ Filename: SV_ Output: RenamedByRenamingTool)
+
+_Example:_
+RenamingTool.exe -def TODO_RENAME
+
+***
+
+**-delim, -delimiter : Delimiter**
+
+_Default:_ ;
+
+Here you can enter a delimiter for your input for prefixes and suffixes.
+
+_Example:_
+RenamingTool.exe -delim ,
+
+***
+
+**-help, --help, -?, ?
+
+This will output an overview over the arguments.
+
+_Example:_
+RenamingTool.exe --help
+
+***
+
 **-o, -output: Output**
 
 _Default:_ false
@@ -29,17 +60,6 @@ _Example:_
 RenamingTool.exe -o
 => RenamingTool.exe -o true
 RenamingTool.exe -o false
-
-***
-
-**-def, -default : Default filename**
-
-_Default:_ RenamedByRenamingTool
-
-This will set a default filename in case the prefix is the name of a file(e.g. Prefix: SV_ Filename: SV_ Output: RenamedByRenamingTool)
-
-_Example:_
-RenamingTool.exe -def TODO_RENAME
 
 ***
 
@@ -69,23 +89,3 @@ _Example:_
 RenamingTool.exe -s mp3;jpg
 RenamingTool.exe -s .mp3;.jpg
 RenamingTool.exe -delim , -s mp3,jpg
-
-***
-
-**-delim, -delimiter : Delimiter**
-
-_Default:_ ;
-
-Here you can enter a delimiter for your input for prefixes and suffixes.
-
-_Example:_
-RenamingTool.exe -delim ,
-
-***
-
-**-help, --help, -?, ?
-
-This will output an overview over the arguments.
-
-_Example:_
-RenamingTool.exe --help
