@@ -1,2 +1,2 @@
 You can use command line arguments, this way you won't have to enter anything manually into the console.
-See how to use command line arguments here <(EDIT LINK)>
+See how to use command line arguments here <https://github.com/Chabare/RenamingTool/wiki/Command-Line-Arguments>
