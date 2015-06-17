@@ -80,3 +80,12 @@ Here you can enter a delimiter for your input for prefixes and suffixes.
 
 _Example:_
 RenamingTool.exe -delim ,
+
+***
+
+**-help, --help, -?, ?
+
+This will output an overview over the arguments.
+
+_Example:_
+RenamingTool.exe --help
