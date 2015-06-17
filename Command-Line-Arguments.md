@@ -39,7 +39,7 @@ RenamingTool.exe -delim ,
 
 ***
 
-**-help, --help, -?, ?
+**-help, --help, -?, ?**
 
 This will output an overview over the arguments.
 
