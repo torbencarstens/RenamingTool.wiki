@@ -3,6 +3,7 @@ You can use following command line arguments:
 ***
 
 **-d : Directory**
+
 _Default:_ .
 
 Here you can enter the directory you want to have loaded.
@@ -17,6 +18,7 @@ RenamingTool.exe -d .
 ***
 
 **-o : Output**
+
 _Default:_ false
 
 You can say whether you want the program to output anything while it's doing the work.
@@ -31,6 +33,7 @@ RenamingTool.exe -o false
 ***
 
 **-def : Default filename**
+
 _Default:_ RenamedByRenamingTool
 
 This will set a default filename in case the prefix is the name of a file(e.g. Prefix: SV_ Filename: SV_ Output: RenamedByRenamingTool)
@@ -39,6 +42,7 @@ _Example:_
 RenamingTool.exe -def TODO_RENAME
 
 **-p : Prefix**
+
 _Default:_ There is no default value
 
 Here you can enter a list of prefixes which you want to be removed.
@@ -50,6 +54,7 @@ RenamingTool.exe -p SV_;SD_;SA_
 RenamingTool.exe -delim , -p SV_,SD_,SA_
 
 **-s : Suffix**
+
 _Default:_ any
 
 Here you can enter a list of suffixes which you want to be removed.
@@ -62,6 +67,7 @@ RenamingTool.exe -s .mp3;.jpg
 RenamingTool.exe -delim , -s mp3,jpg
 
 **-delim : Delimiter**
+
 _Default:_ ;
 
 Here you can enter a delimiter for your input for prefixes and suffixes.
