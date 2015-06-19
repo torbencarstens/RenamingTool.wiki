@@ -48,6 +48,18 @@ RenamingTool.exe --help
 
 ***
 
+**-nc, -nonechar: None characters**
+_Default: False_
+
+This will remove leading none alphanumeric characters from the filename.
+e.g. 01 - ASD.mp3
+-> ASD.mp3
+
+_Example:_
+RenamingTool.exe -nc
+
+***
+
 **-o, -output: Output**
 
 _Default:_ false
