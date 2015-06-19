@@ -49,6 +49,7 @@ RenamingTool.exe --help
 ***
 
 **-nc, -nonechar: None characters**
+
 _Default: False_
 
 This will remove leading none alphanumeric characters from the filename.
