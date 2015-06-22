@@ -90,6 +90,43 @@ RenamingTool.exe -delim , -p SV_,SD_,SA_
 
 ***
 
+**-r, -recursive : Recursive**
+
+_Default:_ False
+
+Here you can choose whether you want the tool to rename files in sub-directories.
+
+_Example:_ 
+RenamingTool.exe -r
+RenamingTool.exe -r true
+RenamingTool.exe -r false
+
+***
+
+**-rd, -recursivedepth : Recursive depth**
+
+_Default: MAX_INT_
+
+Here you can choose how deep into your directory the tool should go.
+
+_Example:_
+RenamingTool.exe -r -rd 1
+RenamingTool.exe -r -rd 0 // 0 -> MAX_INT
+
+***
+
+**-re, -recursiveexclude : Recursive exclusion**
+
+_Default: None_
+
+Here you can enter a list of folder names which you don't want to be renamed.
+
+_Example:_
+RenamingTool.exe -r -rd 1 -re Spotify
+RenamingTool.exe -r -rd 1 -re Spotify;StuffWithNumbers;KeepNumbers
+
+***
+
 **-s, -suffix : Suffix**
 
 _Default:_ any
