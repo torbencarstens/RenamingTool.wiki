@@ -6,3 +6,5 @@ You can also enter certain suffixes(file types, e.g. mp3), then only files of th
 
 
 To the How To <https://github.com/Chabare/RenamingTool/wiki/How-To>
+
+Known Bugs <https://github.com/Chabare/RenamingTool/wiki/Known-Bugs>
