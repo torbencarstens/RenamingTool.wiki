@@ -142,3 +142,17 @@ _Example:_
 RenamingTool.exe -s mp3;jpg
 RenamingTool.exe -s .mp3;.jpg
 RenamingTool.exe -delim , -s mp3,jpg
+
+***
+
+**-uc, -untilcharacter**
+
+_Default:_ None
+
+This will remove everything until the first occurrence of given char.
+It will also remove leading whitespaces.
+(Whitespace will be shown as "_")
+e.g. Chabare_-_Picture.jpg -> Picture.jpg
+
+_Example:_
+RenamingTool.exe -uc -
