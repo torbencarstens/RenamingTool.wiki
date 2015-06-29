@@ -56,6 +56,9 @@ This will remove leading none alphabetical characters from the filename.
 e.g. 01 - ASD.mp3
 -> ASD.mp3
 
+Does NOT rename files with only non-alphabetical characters(ignoring the filetpye).
+e.g. 123 (1).txt
+-> 123 (1).txt
 _Example:_
 RenamingTool.exe -nc
 
