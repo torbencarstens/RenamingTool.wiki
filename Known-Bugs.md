@@ -1,1 +1,1 @@
-Some filenames can't be read correctly(Assumption: None ANSI characters), these files are ignored during renaming.
+Some filenames can't be read correctly(Assumption: None ANSI characters), these files are ignored during renaming(Sorry).
