@@ -52,7 +52,7 @@ RenamingTool.exe --help
 
 _Default: False_
 
-This will remove leading none alphanumeric characters from the filename.
+This will remove leading none alphabetical characters from the filename.
 e.g. 01 - ASD.mp3
 -> ASD.mp3
 
