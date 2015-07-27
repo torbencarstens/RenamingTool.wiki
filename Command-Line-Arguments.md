@@ -183,6 +183,8 @@ RenamingTool.exe -t "ASD"
 
 RenamingTool.exe -to "ASD"
 
+RenamingTool.exe -r -to "ASD"
+
 ***
 
 **-uc, -untilcharacter**
