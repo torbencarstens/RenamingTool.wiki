@@ -171,6 +171,20 @@ RenamingTool.exe -delim , -s mp3,jpg
 
 ***
 
+**-t, -to**
+
+_Default:_ None
+
+This will rename everything in the directory to a specific name.
+
+_Example:_
+
+RenamingTool.exe -t "ASD"
+
+RenamingTool.exe -to "ASD"
+
+***
+
 **-uc, -untilcharacter**
 
 _Default:_ None
